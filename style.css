@@ -1,0 +1,456 @@
+/* ফন্ট ও রিসেট */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+
+
+
+/* হেডার ব্যাকগ্রাউন্ড */
+header {
+    background: #2c3e50;
+    padding: 10px 20px;
+    color: white;
+}
+
+/* লোগো + সার্চবক্স */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* ছোট স্ক্রিনে ব্রেক করবে */
+    margin-bottom: 5px;
+}
+
+.logo img {
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 10px;
+    margin-left: 60px;
+}
+
+/* সার্চ বক্স */
+.search-box {
+    flex: 1;
+    text-align: center;
+}
+
+.search-box input {
+    width: 60%;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+}
+
+.search-box button {
+    padding: 8px 12px;
+    border: none;
+    background: #e67e22;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.search-box button:hover {
+    background: #d35400;
+}
+
+/* নেভিগেশন মেনু */
+.navbar {
+    background: #0b4f8a;
+    padding: 10px 0;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+/* সুন্দর হোভার ইফেক্ট */
+.navbar ul li a:hover {
+    background: #e67e22;
+    color: #fff;
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+
+
+
+
+
+body {
+    background-color: #f0f8ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* হেডার */
+header {
+    background-color: #0f4c81;
+    color: white;
+   
+    text-align: center;
+  
+}
+
+header h1 {
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: #ffd700;
+}
+
+/* পরিচিতি সেকশন */
+.intro {
+    background-color: #e6f0fa;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.intro h2 {
+    color: #0f4c81;
+    margin-bottom: 10px;
+}
+
+/* পণ্য সেকশন */
+.products {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.products h2 {
+    color: #0f4c81;
+    margin-bottom: 30px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.product-card h3 {
+    margin: 10px 0;
+    font-size: 20px;
+    color: #0f4c81;
+}
+
+.price {
+    font-size: 18px;
+    color: #ff4500;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s, opacity 0.3s;
+}
+
+.product-card:hover .price {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* ইনফো সেকশন */
+.info {
+    background-color: #d6ecf3;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.info h2 {
+    margin-bottom: 20px;
+    color: #0f4c81;
+}
+
+.info ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.info ul li {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* ফুটার */
+/* ফুটার ডিজাইন */
+footer {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 30px 20px;
+    font-family: Arial, sans-serif;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 20px;
+}
+
+/* প্রতিটি সেকশন */
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #e67e22;
+    text-transform: uppercase;
+}
+
+/* লিংক স্টাইল */
+.footer-section a {
+    color: #ecf0f1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: #e67e22;
+}
+
+/* ফুটার নিচের বর্ডার */
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Hover ইফেক্ট */
+.footer-section:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.slider-container {
+    width: 90%;
+    max-width: 1200px;
+    position: relative;
+}
+
+.slider-wrapper {
+    position: relative;
+    overflow: hidden; /* This hides the parts of the slides that are off-screen */
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease; /* Adds a smooth sliding animation */
+}
+
+.slide {
+    flex-shrink: 0; /* Prevents slides from shrinking */
+    width: 20%; /* Each slide takes up 20% of the container width */
+    text-align: center;
+    padding: 15px;
+    margin: 0 10px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.slide img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.slide-title {
+    font-weight: bold;
+    margin: 0;
+}
+
+.slide-subtitle {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Navigation buttons */
+.slider-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    padding: 10px 15px;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+#prevBtn {
+    left: -20px;
+}
+
+#nextBtn {
+    right: -20px;
+}
+
+.slider-nav-btn:hover {
+    background-color: #eee;
+}
+
+
+
+
+/* Slide Card Design */
+.slide {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover Effect */
+.slide:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.3);
+}
+
+/* Product Image */
+.slide img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Title & Price */
+.slide-title {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px 0 5px 0;
+    color: #2c3e50;
+}
+
+.slide-subtitle {
+    font-size: 16px;
+    color: #e67e22;
+    margin-bottom: 10px;
+}
+
+/* Add to Cart Button */
+.cart-btn {
+    padding: 10px 20px;
+    border: none;
+    background: #27ae60;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.cart-btn:hover {
+    background: #219150;
+    transform: scale(1.1);
+}
+
+
+.name {
+   
+    
+   
+    padding: 10px;             /* ভেতরে স্পেস */
+    text-align: center;        /* টেক্সট মাঝখানে */
+    width: 60%;                /* বক্সের প্রস্থ */
+    margin: 10px auto;         /* মাঝখানে আনতে */
+   
+}
+
+.name h3 {
+    font-weight: bold;   /* ফন্ট বোল্ড */
+    color: #2c3e50;      /* ফন্ট কালার */
+    font-size: 22px;     /* ফন্ট সাইজ */
+}
+
+
+
+
+
+
+
+
